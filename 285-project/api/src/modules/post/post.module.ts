@@ -16,7 +16,9 @@ export class PostModule {
   public init() {
     this.repository.init();
 
-    return this.post.routes()
+    return {
+      postRouter: this.post.routes(),
+    }
 
   }
 }
